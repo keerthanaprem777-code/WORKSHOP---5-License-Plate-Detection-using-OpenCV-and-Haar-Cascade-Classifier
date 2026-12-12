@@ -158,7 +158,12 @@ plt.show()
 
 <img width="1167" height="666" alt="image" src="https://github.com/user-attachments/assets/5c97f761-a3fa-4431-914d-bd1c08ed0a75" />
 
+
+
 <img width="1257" height="367" alt="image" src="https://github.com/user-attachments/assets/27f4973e-cd8d-4d3d-922a-facda6d080c2" />
+
+
+
 
 ## 5. Functions Used
 
@@ -178,7 +183,3 @@ The Russian license plate detection and blurring experiment was successfully per
 ## 7. Conclusion
 
 This experiment demonstrates how Haar Cascade Classifiers can be used for object detection and how image processing techniques can protect sensitive information by blurring vehicle license plates.
-
-**Submitted By:**  
-CHEVURU KOUSHIK
-**Register Number:** 212225240028
